@@ -1,7 +1,6 @@
 # Rin's Portfolio
 
 Portfolio của Thanh Tuyền (Rin), dựng bằng [Astro](https://astro.build) từ thiết kế Figma.
-https://ribisachi0319.github.io/rin-portfolio/
 
 ## Lệnh
 
